@@ -1,3 +1,9 @@
+<picture>
+    <img alt="MadeForRaspberryPiPico(forthebadge.com)" src="assets/made-for-raspberry-pi-pico.svg">
+</picture>
+
+### Work in progress for a new version, with KiCad 9, new components and codes ! :partying_face:
+
 # EasyPicoPCB
 
 A simple PCB with Raspberry Pi Pico, 3 LEDs, 3 push buttons, 3 potentiometers and a MicroPython code example.
